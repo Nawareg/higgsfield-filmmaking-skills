@@ -52,6 +52,11 @@ gh skill install Nawareg/higgsfield-filmmaking-skills --all --agent claude-code 
 
 غيّر `--agent` للوكيل بتاعك (`codex`، `cursor`، `gemini-cli`، وغيرهم).
 
+### Muse (Meta)
+
+- **Muse Code** (وكيل المطورين): حسب مصادر غير رسمية بيقرا المهارات من نفس مسارات Codex (`~/.agents/skills` أو `.agents/skills` جوه المشروع)، فاستخدم طريقة Codex اللي فوق. المعلومة دي مش مؤكدة من توثيق Meta الرسمي.
+- **تطبيق Muse العادي**: صفحة المساعدة الرسمية بتقول إن المهارات فيه جاهزة من Meta، ومفيش طريقة لرفع مهارة من عندك. الحل: ارفع ملفي `SKILL.md` في المحادثة كمرجع أو الصق محتواهم، واطلب منه يشتغل بيهم.
+
 ### أي وكيل تاني
 
 - لو الوكيل بيدعم Agent Skills: انسخ الفولدرين اللي جوه `skills/` لفولدر المهارات بتاعه.
@@ -71,6 +76,10 @@ gh skill install Nawareg/higgsfield-filmmaking-skills --all --agent claude-code 
 - توثيق Seedance 2.5 وكتالوج وأسعار Higgsfield.
 
 المحتوى هنا ملخّص مكتوب من جديد ومتحقق منه، مش نسخة من ملفات الورشة. القوالب الحرفية الكاملة موجودة في المهارات الرسمية على الرابط اللي فوق.
+
+## License
+
+[MIT](LICENSE)
 
 ## Disclaimer
 
